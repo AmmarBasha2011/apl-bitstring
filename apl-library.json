@@ -1,0 +1,20 @@
+{
+  "name": "bitstring",
+  "package": "bitstring",
+  "version": "1.0.0",
+  "title": "مكتبة bitstring — سلاسل البت للغة APL",
+  "description": "سلاسل البت. كلمات عربية للغة APL تلف حزمة bitstring.",
+  "entry": "bitstring_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bitstring"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bitstring"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bitstring"
+}
